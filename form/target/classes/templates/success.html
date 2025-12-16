@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Success</title>
+    <link rel="stylesheet" th:href="@{/css/styles.css}">
+</head>
+<body>
+
+<div class="container text-center">
+    <h1>Form Submitted!</h1>
+
+    <p>Thank you, <span class="highlight" th:text="${userMessage.name}">Name</span>.</p>
+    <p>Your email: <span class="highlight" th:text="${userMessage.email}">email@example.com</span></p>
+    <p>Your message:</p>
+    <p class="highlight" th:text="${userMessage.message}">Message</p>
+
+    <a class="button-link" th:href="@{/}">Back to form</a>
+</div>
+
+</body>
+</html>
